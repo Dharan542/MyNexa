@@ -43,3 +43,6 @@ logs/
 
 ### IntelliJ (local workspace) ###
 .idea/
+
+### Local H2 database ###
+data/
